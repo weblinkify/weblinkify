@@ -12,8 +12,9 @@
 [![Google Cloud Certified](https://img.shields.io/badge/Google%20Cloud%20Certified-Professional%20Cloud%20Developer-4285F4?logo=googlecloud&logoColor=white)](https://www.linkedin.com/in/daniyaltariq09/details/certifications/)
 [![Live demo](https://img.shields.io/badge/Featured-Telco%20AI%20Ops%20(live)-8B5CF6)](https://telco-ai-ops.vercel.app)
 [![Live demo](https://img.shields.io/badge/AI%20co--pilot-RiskPilot%20(live)-22c55e)](https://riskpilot-field-iq1.vercel.app)
-[![Live demo](https://img.shields.io/badge/New-MedLift%20drone%20logistics%20(live)-2563eb)](https://medlift-logistics-analyzer.vercel.app)
-[![Portfolio](https://img.shields.io/badge/AI%20projects-7%20built-6366f1)](#-featured-ai-work)
+[![Live demo](https://img.shields.io/badge/New-PatchGate%20agent%20guardrails%20(live)-ea580c)](https://patchgate-two.vercel.app)
+[![Live demo](https://img.shields.io/badge/Decision%20support-MedLift%20drone%20logistics%20(live)-2563eb)](https://medlift-logistics-analyzer.vercel.app)
+[![Portfolio](https://img.shields.io/badge/AI%20projects-9%20built-6366f1)](#-featured-ai-work)
 
 </div>
 
@@ -61,6 +62,21 @@ A multi-agent assistant for telecom support and NOC teams. A **LangGraph supervi
 - **Ops:** FastAPI, Next.js console, Postgres, OpenTelemetry traces, Docker + Terraform for Azure Container Apps; Azure OpenAI, OpenAI or Anthropic
 
 **[▶ Live demo](https://telco-ai-ops.vercel.app)** (mock mode, no sign-up) · **[Code](https://github.com/weblinkify/llm-agent-platform)**
+
+---
+
+### 🚧 PatchGate: a safety harness for AI coding agents *(agent guardrails)*
+
+<a href="https://patchgate-two.vercel.app"><img src="https://raw.githubusercontent.com/weblinkify/patchgate/HEAD/docs/images/viewer-blocked.gif" alt="PatchGate: the agent tries to change a protected CI file and the harness stops the run" width="720" /></a>
+
+**A robot can write computer code. PatchGate makes sure the robot follows the rules.** It works like a careful teacher: the AI agent can only *ask* to do things, and PatchGate decides yes or no. It turns a written spec into a pull request, **checks everything itself instead of believing the agent**, and never merges: a person always makes the final call.
+
+- **Human approval:** no code is written until a person approves the plan, and a changed plan needs a new approval
+- **Guardrails:** protected files, tests frozen while the agent codes, no shell, spending and time limits; each guardrail has a test proving the forbidden thing is blocked
+- **Sandbox & audit:** builds and tests run in a locked-down Docker container with no network, and every step goes into a hash-chained log
+- **Evals:** 20 scripted cases gated in CI, including 8 misbehaving agents: 7 stopped by the harness, 1 openly documented gap caught only by hidden tests. They test the harness; real-model runs are not measured yet
+
+Python · C# / .NET 10 · Docker · React + TypeScript · GitHub Actions · **[▶ Live demo](https://patchgate-two.vercel.app)** (a replay of recorded runs, no sign-up) · **[Code](https://github.com/weblinkify/patchgate)**
 
 ---
 
@@ -169,6 +185,7 @@ Clear, regular communication throughout. I'd rather show progress than promise i
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=white)
+![.NET](https://img.shields.io/badge/C%23%20%2F%20.NET-512BD4?logo=dotnet&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?logo=graphql&logoColor=white)
 ![REST](https://img.shields.io/badge/REST%20%2F%20OpenAPI-6BA539?logo=openapiinitiative&logoColor=white)
