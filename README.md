@@ -76,7 +76,7 @@ A multi-agent assistant for telecom support and NOC teams. A **LangGraph supervi
 - **Sandbox & audit:** builds and tests run in a locked-down Docker container with no network, and every step goes into a hash-chained log
 - **Evals:** 20 scripted cases gated in CI, including 8 misbehaving agents: 7 stopped by the harness, 1 openly documented gap caught only by hidden tests. They test the harness; real-model runs are not measured yet
 
-Python · C# / .NET 10 · Docker · React + TypeScript · GitHub Actions · **[▶ Live demo](https://patchgate-two.vercel.app)** (a replay of recorded runs, no sign-up) · **[Code](https://github.com/weblinkify/patchgate)**
+Python · C# / .NET 10 · Docker · React + TypeScript · GitHub Actions · **[▶ Live demo](https://patchgate-two.vercel.app)** (a replay of recorded runs, no sign-up) · **[▶ 60-second walkthrough](https://www.loom.com/share/f5e4717a18084f749e1e191d780e92ac)** · **[Code](https://github.com/weblinkify/patchgate)**
 
 ---
 
